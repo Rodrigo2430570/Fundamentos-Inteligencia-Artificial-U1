@@ -1,0 +1,18 @@
+﻿texto,categoria,esperado_manual,original,puntaje_original,mejorado,puntaje_mejorado,acierto_original,acierto_mejorado
+"Me encantó esta clase, fue muy divertida",demostracion_video,POSITIVO,POSITIVO,2,POSITIVO,2,True,True
+La clase estuvo aburrida y terrible,demostracion_video,NEGATIVO,NEGATIVO,-2,NEGATIVO,-2,True,True
+La clase estuvo divertida pero el contenido fue aburrido,demostracion_video,NEGATIVO,NEGATIVO,-1,NEGATIVO,-1,True,True
+La clase fue mala pero el profesor fue excelente,contraste,POSITIVO,POSITIVO,1,POSITIVO,1,True,True
+La clase fue buena aunque el final fue horrible,contraste,NEGATIVO,NEGATIVO,-1,NEGATIVO,-1,True,True
+La sesión comienza a las ocho,neutral,NEUTRAL,NEUTRAL,0,NEUTRAL,0,True,True
+No fue buena,negacion,NEGATIVO,POSITIVO,1,NEGATIVO,-1,False,True
+No estuvo mal,negacion,POSITIVO,NEGATIVO,-1,POSITIVO,1,False,True
+La película fue buena sin embargo aburrida,conector_compuesto,NEGATIVO,NEUTRAL,0,NEGATIVO,-1,False,True
+INCREIBLE Y GENIAL,tildes_y_mayusculas,POSITIVO,POSITIVO,1,POSITIVO,2,True,True
+No me gustó la película,negacion,NEGATIVO,NEUTRAL,0,NEGATIVO,-1,False,True
+El servicio fue pesimo,tildes,NEGATIVO,NEUTRAL,0,NEGATIVO,-1,False,True
+La película fue buena pero no fue divertida,contraste_y_negacion,NEGATIVO,POSITIVO,3,NEGATIVO,-1,False,True
+"No es mala, es excelente",puntuacion,POSITIVO,NEUTRAL,0,POSITIVO,2,False,True
+Ni buena ni mala,equilibrio,NEUTRAL,NEUTRAL,0,NEUTRAL,0,True,True
+,vacio,NEUTRAL,NEUTRAL,0,NEUTRAL,0,True,True
+"Qué bien, otra vez se cayó el sistema",sarcasmo_limitacion,NEGATIVO,POSITIVO,1,POSITIVO,1,False,False

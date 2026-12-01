@@ -1,0 +1,7 @@
+﻿archivo,real,prediccion,porcentaje,acierto,p_fondo,p_limon,p_naranja
+Fondo8.jpg,fondo,fondo,99.9998,True,0.99999786,2.11e-06,3e-08
+Fondo9.jpg,fondo,fondo,99.926,True,0.99926036,0.00073941,2.4e-07
+Limon7.jpg,limon,limon,99.1636,True,0.00801416,0.99163641,0.00034943
+Limon9.jpg,limon,limon,99.9636,True,3.408e-05,0.99963565,0.00033027
+Naranja7.jpg,naranja,naranja,100.0,True,0.0,0.0,1.0
+Naranja8.jpg,naranja,naranja,100.0,True,0.0,7e-08,0.99999993

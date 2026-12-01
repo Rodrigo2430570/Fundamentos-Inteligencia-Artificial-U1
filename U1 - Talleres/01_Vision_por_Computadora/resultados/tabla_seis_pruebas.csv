@@ -1,0 +1,7 @@
+﻿prueba,anticipacion,modelo_inicial,porcentaje_inicial,acierto_inicial,modelo_mejorado,porcentaje_mejorado,acierto_mejorado
+Prueba_Limon_Fondo_Diferente.jpeg,limon,limon,100.0,True,limon,99.553,True
+Prueba_Limon_No_Luz.jpeg,limon,limon,98.6076,True,limon,99.9857,True
+Prueba_Limon_Original.jpeg,limon,fondo,69.5587,False,limon,55.5867,True
+Prueba_Naranja_Fondo_Diferente.jpeg,naranja,limon,99.9997,False,naranja,99.9382,True
+Prueba_Naranja_No_Luz.jpeg,naranja,naranja,99.9958,True,naranja,60.1246,True
+Prueba_Naranja_Original.jpeg,naranja,naranja,99.9957,True,naranja,100.0,True

@@ -1,0 +1,37 @@
+[
+  {
+    "poblacion": 60,
+    "mutacion": 0.0,
+    "exitos": 3,
+    "repeticiones": 10,
+    "generaciones_medias_exitos": 6.0
+  },
+  {
+    "poblacion": 60,
+    "mutacion": 0.01,
+    "exitos": 7,
+    "repeticiones": 10,
+    "generaciones_medias_exitos": 8.285714285714286
+  },
+  {
+    "poblacion": 60,
+    "mutacion": 0.05,
+    "exitos": 10,
+    "repeticiones": 10,
+    "generaciones_medias_exitos": 11.7
+  },
+  {
+    "poblacion": 60,
+    "mutacion": 0.2,
+    "exitos": 10,
+    "repeticiones": 10,
+    "generaciones_medias_exitos": 18.7
+  },
+  {
+    "poblacion": 120,
+    "mutacion": 0.05,
+    "exitos": 10,
+    "repeticiones": 10,
+    "generaciones_medias_exitos": 9.4
+  }
+]

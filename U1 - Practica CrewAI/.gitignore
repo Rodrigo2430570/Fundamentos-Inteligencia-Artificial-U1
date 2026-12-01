@@ -1,0 +1,6 @@
+.venv/
+.env
+__pycache__/
+salidas/
+cron.log
+.ejecucion.lock

@@ -1,0 +1,6 @@
+Tema: Modelos de IA pequeños para proyectos educativos
+Modo: CrewAI con respuestas de prueba, sin modelo generativo.
+Fuentes: 3 (catálogo local).
+Analista de fuentes completó «Analizar fuentes».
+Redactor técnico completó «Redactar informe».
+Archivos: salidas\20261130_085559_293460\fichas.md y salidas\20261130_085559_293460\informe.md

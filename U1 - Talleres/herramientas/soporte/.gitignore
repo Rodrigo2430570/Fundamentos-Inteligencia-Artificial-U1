@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+herramientas/cache_modelos/
+herramientas/kernel_local/
+herramientas/revision_visual/

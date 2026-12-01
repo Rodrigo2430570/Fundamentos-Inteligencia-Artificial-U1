@@ -1,0 +1,404 @@
+[
+  {
+    "clase": "naranja",
+    "archivo": "Naranja9.jpeg",
+    "accion": "excluido",
+    "motivo": "Copia exacta de Prueba_Naranja_Original.jpeg"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja7.jpeg",
+    "accion": "reservado_para_prueba_final"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja8.jpeg",
+    "accion": "reservado_para_prueba_final"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja 1.jpeg",
+    "accion": "original",
+    "sha256": "eac4da4cfe2772d793d2c579250a68f81025b81b6a64c0baefc2eb98698365cb"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja10.jpeg",
+    "accion": "original",
+    "sha256": "93f327b79385fe20d30484bbcd7bc34d93399657b169be8b8178a475c961d092"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja11.jpeg",
+    "accion": "original",
+    "sha256": "964e244d491021f56f3e6010a57c85481579e82a80a370a41f60537be8b9cdce"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja12.jpeg",
+    "accion": "original",
+    "sha256": "43a8bf88c27c115ca106f87e13c21365f1d2630a909e885359a16824e3397eaf"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja13.jpeg",
+    "accion": "original",
+    "sha256": "52af039e67cf2520b40549c56bcb314f16dfc3f5075dfcfb03982e2f32638b52"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja14.jpeg",
+    "accion": "original",
+    "sha256": "77e44676a3a8bc11c1292f4c087f45b82d59634f16783000b8f73e1eaf4783b1"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja15.jpeg",
+    "accion": "original",
+    "sha256": "318d4cf2ac2c9d9069e417634fe13b6174fe781d9545addd1b4f80624291b70e"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja16.jpeg",
+    "accion": "original",
+    "sha256": "3cda0be34d14c3b1361dbdccc1b88046cf4adae9994df94f53b90c68da64f940"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja17.jpeg",
+    "accion": "original",
+    "sha256": "08b72b3ead95fbd9e04586e679a88a53ae07bab51648da1540ce022da28e6290"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja2.jpeg",
+    "accion": "original",
+    "sha256": "fdaa68ae8105cb5860da7086b9250438c5dde17bc60d6eb7cb1d2bbcb8281183"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja3.jpeg",
+    "accion": "original",
+    "sha256": "8dc832788aec27b8279c66f69c9f00c56bcf10fe26e6a50543ad3b7abae0174c"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja4.jpeg",
+    "accion": "original",
+    "sha256": "b2232c9d48051bee7b52f4850ec229f905512e4631a1908ff0f16f939dd14477"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja5.jpeg",
+    "accion": "original",
+    "sha256": "dd2fe4479d329f1be992c88afd3c5a325da35df20fa7bd6bfd3e5f400e8a9763"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "Naranja6.jpeg",
+    "accion": "original",
+    "sha256": "e48070ddade9ff676b5c9d48b6264de760bcd2476b0d6cd96dde170622d12365"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "aumento_01_Naranja 1.jpg",
+    "origen": "Naranja 1.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "aumento_02_Naranja10.jpg",
+    "origen": "Naranja10.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "aumento_03_Naranja11.jpg",
+    "origen": "Naranja11.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "aumento_04_Naranja12.jpg",
+    "origen": "Naranja12.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "aumento_05_Naranja13.jpg",
+    "origen": "Naranja13.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "naranja",
+    "archivo": "aumento_06_Naranja14.jpg",
+    "origen": "Naranja14.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "limon",
+    "archivo": "Limon8.jpeg",
+    "accion": "excluido",
+    "motivo": "Copia exacta de Prueba_Limon_Original.jpeg"
+  },
+  {
+    "clase": "limon",
+    "archivo": "Limon7.jpeg",
+    "accion": "reservado_para_prueba_final"
+  },
+  {
+    "clase": "limon",
+    "archivo": "Limon9.jpeg",
+    "accion": "reservado_para_prueba_final"
+  },
+  {
+    "clase": "limon",
+    "archivo": "Limon1.jpeg",
+    "accion": "original",
+    "sha256": "17104dd83514725d95b1684a9f9c3ba65e4409d6de38a4bd492d98e8adb49375"
+  },
+  {
+    "clase": "limon",
+    "archivo": "Limon10.jpeg",
+    "accion": "original",
+    "sha256": "b1d4107dbb4f68da4fd1e07ca039613b713d47666dabf83bbc73ecfe59467030"
+  },
+  {
+    "clase": "limon",
+    "archivo": "Limon11.jpeg",
+    "accion": "original",
+    "sha256": "e434a4aeb395dceae655b7e0155c59ed6f660a2be3f1b538f88cfb49500eb0d5"
+  },
+  {
+    "clase": "limon",
+    "archivo": "Limon12.jpeg",
+    "accion": "original",
+    "sha256": "c7f7a334d1f3335b85c109fe39960a4fb1d6673e958187d36ba88b76be00f1ac"
+  },
+  {
+    "clase": "limon",
+    "archivo": "Limon13.jpeg",
+    "accion": "original",
+    "sha256": "a8741729e8d3e2599a3b271b63b7648b2e3d3f20c704324b25b90acfc37c7ac1"
+  },
+  {
+    "clase": "limon",
+    "archivo": "Limon14.jpeg",
+    "accion": "original",
+    "sha256": "07cfa62d9fd0b64576903b7867d7324f32f760aca9271e285c3bc3cb1050d49d"
+  },
+  {
+    "clase": "limon",
+    "archivo": "Limon15.jpeg",
+    "accion": "original",
+    "sha256": "0e6d89396d6f79d07b05252cfcc493eb7b17e964aad3c08c40e4b03ea997203d"
+  },
+  {
+    "clase": "limon",
+    "archivo": "Limon2.jpeg",
+    "accion": "original",
+    "sha256": "cc05667abddeb0f501d7eef6338f0521273936d414e61f5e238b7bda576a2aa5"
+  },
+  {
+    "clase": "limon",
+    "archivo": "Limon3.jpeg",
+    "accion": "original",
+    "sha256": "d4166e2cbc2cb9f743574dab757913327ded09b9573e36fab4975b50143437cb"
+  },
+  {
+    "clase": "limon",
+    "archivo": "Limon4.jpeg",
+    "accion": "original",
+    "sha256": "f5aa9c8e3e1b4bc56d3e6bf2c912f7b5fd256cb77e9915eeb932b4324dc3f5d8"
+  },
+  {
+    "clase": "limon",
+    "archivo": "Limon5.jpeg",
+    "accion": "original",
+    "sha256": "b13732aec6183bc074cf35ba1a8e7607002fae37d89fc267a104b2e28915869e"
+  },
+  {
+    "clase": "limon",
+    "archivo": "Limon6.jpeg",
+    "accion": "original",
+    "sha256": "f1236e51c1f87167dce46d663f1ce7a1a825b6ccdeeff5b8063721363ae6b20c"
+  },
+  {
+    "clase": "limon",
+    "archivo": "aumento_01_Limon1.jpg",
+    "origen": "Limon1.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "limon",
+    "archivo": "aumento_02_Limon10.jpg",
+    "origen": "Limon10.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "limon",
+    "archivo": "aumento_03_Limon11.jpg",
+    "origen": "Limon11.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "limon",
+    "archivo": "aumento_04_Limon12.jpg",
+    "origen": "Limon12.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "limon",
+    "archivo": "aumento_05_Limon13.jpg",
+    "origen": "Limon13.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "limon",
+    "archivo": "aumento_06_Limon14.jpg",
+    "origen": "Limon14.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "limon",
+    "archivo": "aumento_07_Limon15.jpg",
+    "origen": "Limon15.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "limon",
+    "archivo": "aumento_08_Limon2.jpg",
+    "origen": "Limon2.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "Fondo8.jpeg",
+    "accion": "reservado_para_prueba_final"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "Fondo9.jpeg",
+    "accion": "reservado_para_prueba_final"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "Fondo1.jpeg",
+    "accion": "original",
+    "sha256": "24b4ece2df17321d6aaeb11a1cc616e54dc8387e431a3b0bb9773838b46b244d"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "Fondo10.jpeg",
+    "accion": "original",
+    "sha256": "0acdedef56b1a9e87282547a7fd6e27f8356fd04b20f1a7890ce9ab67dada4b3"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "Fondo11.jpeg",
+    "accion": "original",
+    "sha256": "bfdd6253edc336103636e4a2942ec66b1ca1c31e96292fd71e1aa88b195af257"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "Fondo12.jpeg",
+    "accion": "original",
+    "sha256": "077643595e20df7e966786bc0f4a7b5c8b8d625574b9909c6292ea8bd811b49e"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "Fondo13.jpeg",
+    "accion": "original",
+    "sha256": "5c26c83b0c968a189f1274e01e472bdbc673f21e4cb62ec91f68fe7fde2c41d0"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "Fondo14.jpeg",
+    "accion": "original",
+    "sha256": "f5a5be2bed4fa57af8bec6758214a33362b4c5516f0935b9c48d825fce459914"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "Fondo15.jpeg",
+    "accion": "original",
+    "sha256": "5dee747a62942ef76b661ea259fc442ecdae7b3da98ee00e9da9a53913fc665a"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "Fondo2.jpeg",
+    "accion": "original",
+    "sha256": "362faba1e800216ae3895cdc96bbb7b0dd19834fe0b32b326de160c345e3ee4d"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "Fondo3.jpeg",
+    "accion": "original",
+    "sha256": "8e31372bb41632f0f824230777c6163b3d4ae99342edd2d7391371d74d9a084e"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "Fondo4.jpeg",
+    "accion": "original",
+    "sha256": "f2939ee344c758d8e2f9199e4936cb3a4e29713cb1e3138c225d54a1cd19cdfe"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "Fondo5.jpeg",
+    "accion": "original",
+    "sha256": "4bca66d40af6eb3a4f01b1981e00762c1746934c289289141db159165f0a625d"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "Fondo6.jpeg",
+    "accion": "original",
+    "sha256": "e6601016d8231941553d97124c1c70141a92d644131a4141525a3fff1a50d466"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "Fondo7.jpeg",
+    "accion": "original",
+    "sha256": "d47a7f0f3ebd687b812fec7b8cb7e9d0545759a2fa50329e138d711a559fd841"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "aumento_01_Fondo1.jpg",
+    "origen": "Fondo1.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "aumento_02_Fondo10.jpg",
+    "origen": "Fondo10.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "aumento_03_Fondo11.jpg",
+    "origen": "Fondo11.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "aumento_04_Fondo12.jpg",
+    "origen": "Fondo12.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "aumento_05_Fondo13.jpg",
+    "origen": "Fondo13.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "aumento_06_Fondo14.jpg",
+    "origen": "Fondo14.jpeg",
+    "accion": "aumento_espejo"
+  },
+  {
+    "clase": "fondo",
+    "archivo": "aumento_07_Fondo15.jpg",
+    "origen": "Fondo15.jpeg",
+    "accion": "aumento_espejo"
+  }
+]

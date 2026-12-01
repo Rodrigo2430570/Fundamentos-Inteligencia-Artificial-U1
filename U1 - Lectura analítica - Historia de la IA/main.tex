@@ -1,0 +1,328 @@
+\documentclass[12pt, letterpaper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{float}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{helvet}
+\usepackage{setspace} 
+\usepackage{tikz} 
+\renewcommand{\familydefault}{\sfdefault}
+
+
+\onehalfspacing 
+
+
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.95,0.95,0.92}
+
+\geometry{left=2.5cm, right=2.5cm, top=2.5cm, bottom=2.5cm}
+
+\begin{document}
+
+
+% PORTADA
+
+\begin{titlepage}
+    \centering
+    
+ 
+    \begin{figure}[H]
+        \centering
+        \begin{minipage}{0.2\textwidth}
+            \centering
+            \includegraphics[width=3.25cm]{logo1.png} 
+        \end{minipage}
+        \hfill
+        \begin{minipage}{0.2\textwidth}
+            \centering
+            \includegraphics[width=3.25cm]{logo2.png}
+        \end{minipage}
+        \hfill
+        \begin{minipage}{0.2\textwidth}
+            \centering
+            \includegraphics[width=3.25cm]{logo3.png}
+        \end{minipage}
+        \hfill
+        \begin{minipage}{0.2\textwidth}
+            \centering
+            \includegraphics[width=3.25cm]{logo4.png}
+        \end{minipage}
+    \end{figure}
+    
+    \vspace{0.7cm}
+    
+ % TITULOS
+    
+    {\Large \textbf{Universidad Politécnica de Victoria}} \\
+    \vspace{0.5cm}
+    {\large Ingeniería en Tecnologías de la Información e Innovación Digital} \\
+    \vspace{2.5cm}
+    
+    {\Huge \textbf{Lectura analítica}} \\
+    \vspace{0.5cm}
+    {\Huge \textbf{Historia de la inteligencia artificial}} \\
+    \vspace{0.5cm}
+    
+    {\Large{}Fundamentos de Inteligencia Artificial} \\
+    \vspace{3cm}
+    
+    \begin{center}
+        \textbf{Alumno:} Rodrigo Damián Alvarez Aguilar\\
+        \textbf{Matrícula:} 2430570\\
+        \textbf{Profesor:} Dr. Said Polanco Martagón\\
+        \textbf{Fecha:} \today
+    \end{center}
+    
+\end{titlepage}
+
+% ÍNDICE
+\newpage
+\tableofcontents
+\newpage
+
+
+% INTRODUCCIÓN
+
+\section{Introducción}
+
+La historia de la inteligencia artificial es, en muchos sentidos, una historia de imaginación y posibilidades infinitas. Desde hace muchos siglos, los seres humanos han soñado con crear seres mecánicos o asistentes que puedan pensar. Estas ideas se pueden encontrar en relatos muy antiguos, como los viajes escritos por Homero, donde se imaginaban trípodes mecánicos que ayudaban a los dioses. A lo largo del tiempo, escritores de ciencia ficción como Julio Verne o Isaac Asimov ayudaron a que la sociedad pensara seriamente en la posibilidad de convivir con máquinas inteligentes. De igual manera, existieron intentos antiguos de crear muñecos mecánicos y figuras de relojería que asombraban al público, como el famoso "Turco", una máquina que jugaba al ajedrez y que incluso llegó a engañar a escritores famosos haciéndoles creer que pensaba por sí misma. 
+
+Sin embargo, no fue sino hasta mediados del siglo veinte cuando las computadoras reales comenzaron a existir y la ciencia ficción empezó a volverse realidad. En el año 1950, el brillante matemático británico Alan Turing publicó un artículo muy famoso en una revista llamada \textit{Mind}. En este trabajo fundamental, Turing hizo una pregunta muy sencilla pero profunda: "¿Pueden pensar las máquinas?". Turing se dio cuenta de que intentar definir la palabra "pensar" era un problema muy complicado y que generaría debates interminables. Para evitar este obstáculo filosófico, inventó un juego práctico conocido como el "Juego de la Imitación", que hoy en todo el mundo se conoce como el Test de Turing. 
+
+En este famoso juego, un juez humano se sienta en una habitación y hace preguntas por escrito. En otra habitación hay una computadora y en otra hay un ser humano real. Las respuestas de ambos llegan en texto. Si el juez no puede descubrir quién es la computadora y quién es la persona después de hacer muchas preguntas, entonces se puede decir que la máquina es lo suficientemente inteligente. Turing eligió el lenguaje porque comunicarse de manera natural es una de las habilidades más complejas que tienen los humanos. Él pensaba que para el año 2000 las computadoras tendrían tanta memoria que lograrían engañar a los jueces humanos sin mayor problema. Aunque esto tomó mucho más tiempo del que él imaginó, su idea cambió el rumbo de la ciencia para siempre.
+
+Es importante mencionar un fenómeno interesante sobre cómo la sociedad percibe esta tecnología, conocido como el "efecto de la IA". Este efecto ocurre cuando un programa de computadora logra hacer algo increíble y, en lugar de considerarlo inteligente, las personas dicen que "solo es una máquina siguiendo instrucciones". En otras palabras, cuando por fin se comprende cómo funciona la tecnología, la magia desaparece y la gente deja de considerarlo inteligencia real.
+
+El propósito de este extenso documento es explicar de forma clara, detallada y con palabras sencillas cómo la inteligencia artificial ha avanzado desde aquellas primeras ideas hasta los potentes sistemas modernos de la actualidad. A lo largo de las siguientes secciones se analizarán las etapas más importantes de esta historia, desde los primeros programas de computadora que seguían reglas estrictas, hasta llegar a los sistemas actuales que tienen la capacidad de aprender por sí solos revisando enormes cantidades de datos.
+
+
+% DESARROLLO CRONOLÓGICO DE LA IA
+
+\section{Desarrollo cronológico de la inteligencia artificial}
+
+Para entender cómo ha crecido y evolucionado la inteligencia artificial a lo largo de las décadas, los historiadores y científicos suelen dividir su historia en diferentes etapas. Estas etapas se parecen mucho a las estaciones del año, pues ha habido momentos de florecimiento y crecimiento (primavera), épocas de grandes logros (verano y otoño) y también periodos de frío estancamiento y decepción (invierno). A continuación se detallan estas fases históricas.
+
+\subsection{El nacimiento y la primavera de la IA}
+
+Todo comenzó a tomar una forma más científica alrededor de la década de los cuarenta. En esa época, durante la Segunda Guerra Mundial, Alan Turing trabajaba descifrando códigos secretos del ejército alemán usando una inmensa máquina electromecánica. El enorme poder matemático de esta máquina lo llevó a reflexionar profundamente sobre si los aparatos eléctricos podrían llegar a ser inteligentes. Al mismo tiempo, escritores como Isaac Asimov inspiraban a los científicos inventando reglas imaginarias de cómo deberían comportarse los robots para no lastimar a los humanos.
+
+Años después, en el verano de 1956, se organizó un evento que cambiaría el mundo para siempre: la Conferencia de Dartmouth en Estados Unidos. En este lugar se reunieron científicos muy brillantes como John McCarthy, Marvin Minsky y Claude Shannon, con el objetivo de encontrar la manera de hacer que las máquinas simularan el razonamiento y el pensamiento del cerebro humano. Fue exactamente en esta reunión donde se utilizó y se hizo oficial por primera vez el nombre "Inteligencia Artificial".
+
+Durante los siguientes años, que se conocen como la primavera de la IA, hubo muchos éxitos iniciales que asombraron al mundo. Por ejemplo, entre los años 1964 y 1966, un investigador llamado Joseph Weizenbaum creó en el Instituto Tecnológico de Massachusetts (MIT) un programa de computadora llamado ELIZA. Este programa era increíble para la época porque podía simular una plática con un humano; funcionaba identificando palabras clave que escribía el usuario y respondiendo con frases que parecían las de un psicólogo humano. También se creó un programa que era capaz de jugar a las damas y aprender de sus propios errores, lo cual fue un salto gigantesco considerando lo extremadamente lentas que eran las máquinas en esos años. Otro gran logro fue un programa capaz de resolver acertijos lógicos y juegos matemáticos por sí mismo. Todos estos logros hicieron que los gobiernos y las empresas se emocionaran muchísimo y comenzaran a invertir millones de dólares en la investigación, esperando tener máquinas pensantes en muy pocos años.
+
+\subsection{Los inviernos de la IA: Dificultades y decepciones}
+
+Lamentablemente, el entusiasmo y las altas expectativas iniciales no duraron mucho tiempo. Los primeros sistemas de inteligencia artificial trataban de imitar a la mente humana usando una técnica de "arriba hacia abajo", es decir, usando listas gigantescas de reglas muy estrictas. A estos sistemas se les conocía como "Sistemas Expertos", y básicamente consistían en miles de instrucciones del tipo "si sucede el caso A, entonces ejecuta la acción B". 
+
+Estos Sistemas Expertos funcionaban muy bien en ambientes controlados, como resolver ecuaciones de matemáticas. Sin embargo, fallaban rotundamente en tareas que cualquier niño pequeño puede hacer sin esfuerzo, como reconocer el rostro de una persona o entender el contexto de una broma. Las máquinas no tenían sentido común.
+
+En el año 1973, debido a los pocos avances reales, un matemático británico llamado James Lighthill escribió un informe muy severo donde criticaba el trabajo de los científicos. En su reporte, Lighthill afirmaba que las máquinas nunca superarían el nivel de un simple aficionado y que era imposible que algún día tuvieran verdadero sentido común. Además, los primeros intentos de traducir idiomas mediante computadoras fueron un completo desastre, ya que los científicos pensaban que solo bastaba con buscar palabras en un diccionario digital sin importar el contexto de las oraciones. 
+
+Como resultado del informe Lighthill y de las muchas promesas incumplidas, los gobiernos de Estados Unidos y Gran Bretaña cortaron de manera abrupta el flujo de dinero para estas investigaciones. A este largo periodo oscuro, de falta de presupuesto y gran decepción en la comunidad científica, se le conoce mundialmente como el primer "Invierno de la IA". 
+
+\subsection{El otoño: La cosecha y el renacimiento moderno}
+
+Después de la temporada de invierno, la inteligencia artificial volvió a tomar fuerza lentamente. Los investigadores se dieron cuenta de que usar reglas estrictas no era el camino correcto para tareas complejas como ver, escuchar o entender un texto largo. Era necesario que los programas de computadora aprendieran por sí mismos revisando ejemplos, dando inicio a la era del Aprendizaje Automático o Machine Learning.
+
+Un momento que quedó marcado en los libros de historia ocurrió en 1997, cuando una súper computadora de la empresa IBM, llamada Deep Blue, logró derrotar al campeón mundial de ajedrez, Gary Kasparov. Deep Blue no usaba técnicas modernas de aprendizaje, sino que era un sistema experto extremadamente rápido que podía calcular 200 millones de movimientos posibles por segundo y ver muchas jugadas hacia el futuro. 
+
+Sin embargo, el verdadero cambio hacia la inteligencia moderna ocurrió años más tarde. En 2015, un programa desarrollado por la empresa Google llamado AlphaGo venció al campeón mundial del juego de mesa milenario conocido como Go. El juego de Go es muchísimo más complicado e intuitivo que el ajedrez, con más movimientos posibles que átomos en el universo. AlphaGo logró esta hazaña no calculando todas las opciones, sino utilizando una tecnología inspirada en el cerebro humano llamada "Redes Neuronales Profundas" (Deep Learning). 
+
+Hoy en día, se vive en la era de los grandes datos (Big Data). Gracias a la inmensa cantidad de información almacenada en internet, las redes neuronales pueden entrenarse para realizar tareas increíbles. Actualmente, la inteligencia artificial está en todas partes: en los teléfonos celulares que reconocen la voz, en las redes sociales, en la medicina y en los automóviles que pueden manejarse completamente solos por las calles de una ciudad.
+
+
+% LÍNEA DE TIEMPO TÉCNICA
+
+\section{Línea de tiempo técnica y lenguajes de programación}
+
+La inteligencia artificial no solo se compone de teorías abstractas; su desarrollo práctico siempre ha estado ligado estrechamente a los lenguajes de programación y a eventos históricos que marcaron su rumbo. 
+
+A continuación, se presenta un diagrama cronológico simple y unificado que combina las fechas clave con la evolución de los lenguajes:
+
+\vspace{1cm}
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[very thick, color=codepurple]
+      
+      \draw[dashed, line width=1.5pt] (0, 1) -- (0, -16);
+      
+     
+      \filldraw (0,0) circle (5pt);
+      \node[anchor=east, xshift=-0.5cm] at (0,0) {\textbf{1950}};
+      \node[anchor=west, xshift=0.5cm, text width=6.5cm] at (0,0) {Alan Turing propone el formalmente el \textbf{Test de Turing}.};
+      
+      
+      \filldraw (0,-1.5) circle (5pt);
+      \node[anchor=west, xshift=0.5cm] at (0,-1.5) {\textbf{1950s - 1960s}};
+      \node[anchor=east, xshift=-0.5cm, text width=6.5cm, align=right] at (0,-1.5) {Nace la IA Simbólica. Se desarrollan lenguajes como \textbf{LISP y POP}.};
+      
+      
+      \filldraw (0,-3) circle (5pt);
+      \node[anchor=east, xshift=-0.5cm] at (0,-3) {\textbf{1956}};
+      \node[anchor=west, xshift=0.5cm, text width=6.5cm] at (0,-3) {Conferencia de Dartmouth: Se acuña el término \textbf{Inteligencia Artificial}.};
+      
+      
+      \filldraw (0,-4.5) circle (5pt);
+      \node[anchor=west, xshift=0.5cm] at (0,-4.5) {\textbf{1964}};
+      \node[anchor=east, xshift=-0.5cm, text width=6.5cm, align=right] at (0,-4.5) {Creación de \textbf{ELIZA}, el primer chatbot conversacional.};
+      
+      
+      \filldraw (0,-6) circle (5pt);
+      \node[anchor=east, xshift=-0.5cm] at (0,-6) {\textbf{1970s - 1980s}};
+      \node[anchor=west, xshift=0.5cm, text width=6.5cm] at (0,-6) {Auge de los Sistemas Expertos y lenguajes lógicos como \textbf{Prolog}.};
+      
+     
+      \filldraw (0,-7.5) circle (5pt);
+      \node[anchor=west, xshift=0.5cm] at (0,-7.5) {\textbf{1973}};
+      \node[anchor=east, xshift=-0.5cm, text width=6.5cm, align=right] at (0,-7.5) {El Informe Lighthill marca el inicio del \textbf{Invierno de la IA}.};
+      
+      
+      \filldraw (0,-9) circle (5pt);
+      \node[anchor=east, xshift=-0.5cm] at (0,-9) {\textbf{1990s - 2000s}};
+      \node[anchor=west, xshift=0.5cm, text width=6.5cm] at (0,-9) {Retorno a los enfoques biológicos y las \textbf{Redes Neuronales}.};
+      
+      
+      \filldraw (0,-10.5) circle (5pt);
+      \node[anchor=west, xshift=0.5cm] at (0,-10.5) {\textbf{1997}};
+      \node[anchor=east, xshift=-0.5cm, text width=6.5cm, align=right] at (0,-10.5) {La máquina \textbf{Deep Blue} de IBM vence al campeón mundial de ajedrez.};
+
+     
+      \filldraw (0,-12) circle (5pt);
+      \node[anchor=east, xshift=-0.5cm] at (0,-12) {\textbf{2015}};
+      \node[anchor=west, xshift=0.5cm, text width=6.5cm] at (0,-12) {El sistema \textbf{AlphaGo} de Google domina el complejo juego de Go.};
+
+     
+      \filldraw (0,-13.5) circle (5pt);
+      \node[anchor=west, xshift=0.5cm] at (0,-13.5) {\textbf{2017}};
+      \node[anchor=east, xshift=-0.5cm, text width=6.5cm, align=right] at (0,-13.5) {Se presenta la arquitectura \textbf{Transformer}, clave para los modelos de texto actuales.};
+      
+      
+      \filldraw (0,-15) circle (5pt);
+      \node[anchor=east, xshift=-0.5cm] at (0,-15) {\textbf{Actualidad}};
+      \node[anchor=west, xshift=0.5cm, text width=6.5cm] at (0,-15) {Dominio indiscutible de \textbf{Python} para el Deep Learning y la IA generativa.};
+      
+    \end{tikzpicture}
+    \caption{Cronología simple de los eventos y lenguajes clave de la IA.}
+\end{figure}
+\vspace{0.5cm}
+
+Como se aprecia en la línea de tiempo, las herramientas que los programadores usan para dar instrucciones a las máquinas se han ido adaptando de la siguiente manera:
+
+\subsection{Décadas de 1950 a 1960: El inicio de los símbolos}
+En los primeros años de la computación, los científicos usaban lenguajes de programación muy especializados como LISP y POP. Estos primeros lenguajes estaban diseñados específicamente para manipular símbolos y palabras con facilidad, lo cual era exactamente lo que se requería para programar las reglas matemáticas de la IA clásica. En estos años se desarrollaron los primeros programas que intentaban replicar el razonamiento humano a través de árboles de decisiones y búsquedas exhaustivas. Los programadores debían tener mucha habilidad porque la memoria de las computadoras era tan pequeña que cada línea de código debía estar perfectamente optimizada.
+
+\subsection{Décadas de 1970 a 1980: El reinado de la lógica}
+Durante la época dorada de los Sistemas Expertos, se hicieron populares otros lenguajes de programación basados en lógica pura, como Prolog. La idea detrás de estas tecnologías era suministrarle a la computadora una gigantesca enciclopedia de conocimientos para que pudiera tomar decisiones como lo haría un médico experto o un ingeniero. Aunque estos lenguajes facilitaban la programación de reglas, su capacidad era muy rígida y no permitía que la computadora descubriera información nueva que no estuviera previamente escrita en el código.
+
+\subsection{Décadas de 1990 a 2000: El regreso de las redes neuronales}
+A finales de los años noventa, la comunidad científica volvió a fijar su atención en las redes neuronales. Los investigadores concluyeron que debían inspirarse en la biología del cerebro humano para lograr avances reales. Las herramientas comenzaron a orientarse hacia el manejo de matrices y cálculos matemáticos masivos. 
+
+\subsection{Actualidad: El dominio indiscutible de Python}
+En la era contemporánea, el lenguaje de programación Python se ha convertido en la herramienta principal y absoluta para los desarrolladores de inteligencia artificial en todo el planeta. La gran ventaja de Python radica en que su forma de escribirse es muy sencilla, limpia y fácil de leer. Además, cuenta con un inmenso ecosistema de librerías gratuitas, tales como NumPy, Pandas y Scikit-learn, que permiten a cualquier estudiante o profesional realizar cálculos matemáticos extremadamente complejos escribiendo apenas unas pocas líneas de código. Estas herramientas han democratizado el acceso a la tecnología, permitiendo que cualquiera con una computadora moderna pueda construir sistemas inteligentes.
+
+
+% ANÁLISIS CRÍTICO: CAPACIDAD DE CÓMPUTO
+
+\section{Análisis crítico: La capacidad de cómputo frente a la teoría}
+
+Es un hecho sorprendente que la base matemática para que las máquinas pudieran aprender por su cuenta no es un invento reciente. Las teorías fundamentales de las redes neuronales artificiales fueron propuestas desde la década de los cuarenta. Por ejemplo, un psicólogo de nombre Donald Hebb ya había escrito teorías sobre cómo las células del cerebro humano se conectan para generar el aprendizaje. Si las fórmulas matemáticas ya existían desde hace tantos años, surge la pregunta evidente: ¿Por qué la inteligencia artificial tardó más de medio siglo en convertirse en una realidad útil para la sociedad?
+
+La respuesta definitiva se encuentra en la capacidad de cómputo. En el año 1969, dos científicos muy influyentes llamados Marvin Minsky y Seymour Papert escribieron un libro donde demostraron con pruebas matemáticas irrefutables que las computadoras de esa época no tenían la potencia necesaria para ejecutar redes neuronales complejas. Las computadoras de los años sesenta y setenta eran gigantescas en tamaño, pero ridículamente lentas y con memorias muy limitadas. Procesar tan solo unas pocas conexiones neuronales artificiales tomaba demasiado tiempo. Este libro provocó que casi ninguna universidad en el mundo quisiera estudiar el aprendizaje profundo durante décadas, estancando el progreso.
+
+Todo el panorama cambió drásticamente en las últimas dos décadas. La tecnología de fabricación de procesadores avanzó enormemente. En particular, las tarjetas gráficas (conocidas como GPUs), que originalmente fueron inventadas para que los videojuegos se vieran más realistas, resultaron ser la pieza perfecta para la inteligencia artificial. A diferencia de un procesador normal que hace tareas complejas una por una, una tarjeta gráfica es excelente para realizar millones de operaciones matemáticas pequeñas al mismo tiempo. 
+
+Al juntar esta nueva súper potencia de cálculo con las montañas infinitas de datos que hoy existen en internet, las redes neuronales profundas que Minsky descartó por ser ineficientes, de repente cobraron vida. Queda claro que el hardware fue siempre el verdadero obstáculo en la historia de la inteligencia artificial. En la actualidad, gracias a potentes servidores equipados con hardware especializado, los científicos pueden entrenar modelos colosales que logran escribir poemas, diagnosticar enfermedades o traducir idiomas en tiempo real. 
+
+
+% TRANSICIÓN HACIA EL MACHINE LEARNING Y TINYML
+
+\section{Transición hacia el Machine Learning y TinyML}
+
+La evolución más significativa en toda la historia de la informática es el paso de usar reglas programadas a mano por humanos, a utilizar sistemas que se guían puramente por los datos. 
+
+Para ilustrar este cambio, se puede usar un ejemplo muy conocido: intentar que una computadora distinga entre la foto de un perro chihuahua y la foto de un pequeño pastelillo tipo "muffin". En la IA antigua, un programador tendría que pasar meses enteros intentando escribir reglas precisas: "si la imagen tiene dos triángulos oscuros arriba, son orejas", o "si hay manchas oscuras pequeñas, son ojos". Este método siempre fracasa porque la vida real tiene sombras, formas extrañas y perspectivas únicas. Ninguna lista de reglas es suficientemente grande para cubrir la realidad.
+
+Con la llegada del Aprendizaje Automático (Machine Learning), el paradigma cambia. En lugar de escribir reglas desesperadamente, el humano simplemente le muestra a la computadora un millón de fotos reales de perros y un millón de fotos de pastelillos. Mediante operaciones estadísticas, la computadora encuentra los patrones ocultos en los colores y las formas por su propia cuenta. Esta capacidad de aprender de los datos externos es lo que ha impulsado a la tecnología a su nivel actual.
+
+Sin embargo, estos enormes modelos matemáticos requieren computadoras de gran tamaño y consumen mucha electricidad. Como respuesta a este nuevo problema, los científicos han creado una rama de estudio muy novedosa llamada TinyML (Aprendizaje Automático Diminuto). El propósito de TinyML es hacer que los programas inteligentes sean tan compactos y optimizados que puedan instalarse en dispositivos sumamente pequeños y de recursos energéticos muy limitados, como un reloj de pulsera, una cámara de seguridad económica o un sensor en un cultivo agrícola. Esto representa una gran ventaja porque permite que los aparatos tomen decisiones inteligentes de manera local, sin necesidad de gastar batería conectándose a internet, y manteniendo la información de las personas completamente privada.
+
+
+% ÉTICA, TRABAJO Y EL FUTURO DE LA IA
+
+\section{Ética, trabajo y el futuro de la IA}
+
+A medida que los sistemas artificiales se integran cada vez más en la vida cotidiana de las personas, surgen desafíos legales y morales de enorme importancia que deben ser discutidos. 
+
+\subsection{El impacto en el mercado laboral}
+Una de las mayores preocupaciones es qué pasará con los empleos. De manera similar a como las máquinas de fábrica reemplazaron los trabajos físicos, la IA moderna amenaza con reemplazar trabajos de oficina que requieren procesar información. El trabajo humano se puede clasificar en tres tipos: tareas mecánicas, tareas de pensamiento y tareas de sentimiento. Las investigaciones demuestran que las computadoras dominarán las tareas de pensamiento, lo que significa que en el futuro, los trabajadores humanos tendrán que enfocarse mucho más en las tareas de sentimiento, como comunicarse, tener empatía y cuidar a otras personas.
+
+\subsection{Sesgos, discriminación y ética}
+Aunque se piensa que las computadoras son imparciales, en realidad pueden cometer errores muy graves. Como los modelos aprenden de los datos que los humanos generan, terminan heredando todos los prejuicios y defectos de la sociedad. Se han reportado casos documentados donde sensores de reconocimiento facial de autos autónomos tienen dificultades para detectar a personas con tonos de piel más oscura, simplemente porque fueron entrenados con fotografías de personas de piel clara. De igual manera, se han encontrado sistemas utilizados por jueces en tribunales que resultaban ser discriminatorios. Para solucionar esto, es urgente que existan reglas claras sobre cómo entrenar y auditar la calidad de los datos para garantizar que la tecnología sea justa para todos.
+
+Además, los creadores de esta tecnología tienen que enfrentar dilemas morales históricos, como el conocido "Problema del Tranvía". Si un automóvil que se conduce solo pierde los frenos, la computadora tendrá que decidir en fracciones de segundo entre dos males menores, haciendo cálculos fríos sobre vidas humanas. Estos desafíos obligan a la sociedad a crear leyes nuevas y complejas.
+
+\subsection{El nuevo test de Turing: Redes mixtas}
+Ante estos avances, algunos científicos sugieren que la forma de medir la inteligencia de las máquinas debe cambiar. Ya no tiene sentido evaluar a un programa aislándolo en una habitación para ver si puede engañar a un juez en un chat de texto. El lenguaje humano es una herramienta social y colaborativa. Hoy en día, la mayoría de los trabajos se realizan en equipos donde participan humanos y diversas computadoras al mismo tiempo, lo que se conoce como "redes mixtas". 
+
+La nueva prueba para las máquinas debería enfocarse en evaluar qué tan bien pueden trabajar en equipo junto a las personas durante largos periodos de tiempo. Una máquina realmente inteligente será aquella que colabore en el trabajo sin ser una molestia, compartiendo información solo cuando sea necesario y adaptándose a las necesidades de sus compañeros humanos, demostrando una verdadera utilidad social.
+
+
+% CONCLUSIONES PERSONALES
+
+\section{Conclusiones personales}
+
+Tras completar este trabajo de fin de curso, he llegado a una conclusión fundamental: la inteligencia artificial (IA) ya no es un concepto tan artificial ni tan poco natural como podría parecer. La transición del pensamiento estructurado en instrucciones lógicas implantadas por los programadores al análisis estadístico realizado por los algoritmos pone claramente de relieve un patrón importante: formarse una idea y dotarla de estructura mediante datos suele ser un proceso prolongado y complejo. Del mismo modo, resulta igualmente evidente que, sin las capacidades adecuadas del soporte técnico como los ordenadores capaces de procesar cálculos, ninguna estructura de datos sería viable.
+
+También puedo afirmar que la capacidad de utilizar diferentes plataformas es igualmente fundamental en el desarrollo avanzado de la IA. Al observar la naturaleza de mi proyecto, percibo claramente cómo los entornosvirtuales contribuyen a mantener la seguridad de toda la operación. Más específicamente, los entornos virtuales de Python permiten trabajar con diversas bibliotecas y scripts simultáneamente gracias a su independencia respecto al sistema operativo. De este modo, el script en sí es seguro frente a cualquier otro programa, y viceversa. 
+
+Mantener la separación entre distintos componentes técnicos cuando se trabajan con bibliotecas matemáticas comoNumPy oScikit-Learn es crucial para los investigadores de la IA que abordan proyectos a gran escala. Así pues, si deseamos dar forma al futuro de la tecnología, debemos empezar a pensar en cómo podemos aprovechar mejor nuestras capacidades actuales en materia de programación y hardware. En otras palabras, será fundamental tener en cuenta las consideraciones técnicas al explorar nuevas fronteras en la inteligencia artificial. Esperemos que nuestra futura sociedad pueda beneficiarseventualmente de las similitudes entre el trabajo humano y el de la IA, siempre que podamos demostrar que nuestras intenciones sean realmente honestas.
+
+
+% BIBLIOGRAFÍA
+
+\newpage
+\section{Bibliografía}
+\begin{thebibliography}{9}
+
+\bibitem{haenlein} 
+Haenlein, M., \& Kaplan, A. (2019). A Brief History of Artificial Intelligence: On the Past, Present, and Future of Artificial Intelligence. \textit{California Management Review, 61}(4), 5-14.
+
+\bibitem{buchanan}
+Buchanan, B. G. (2005). A (Very) Brief History of Artificial Intelligence. \textit{AI Magazine, 26}(4), 53-60.
+
+\bibitem{zenil}
+Zenil, H. (2019). Compression is Comprehension: The Unreasonable Effectiveness of Digital Computation in the Natural World. \textit{arXiv preprint arXiv:1904.10258v3}.
+
+\bibitem{grosz}
+Grosz, B. J. (2012). What Question Would Turing Pose Today? \textit{AI Magazine}, 73-81.
+
+\bibitem{abramson}
+Abramson, D. (2011). Descartes' influence on Turing. \textit{Studies in History and Philosophy of Science}.
+
+\bibitem{milkowski}
+Milkowski, M. (2022). Turing's Conceptual Engineering. \textit{Philosophies, 7}(69).
+
+\bibitem{zhang}
+Zhang, E. Y., Cheok, A. D., Pan, Z., Cai, J., \& Yan, Y. (2023). From Turing to Transformers: A Comprehensive Review and Tutorial on the Evolution and Applications of Generative Transformer Models. \textit{Sci, 5}(46).
+
+\bibitem{warden2019}
+Warden, P., \& Situnayake, D. (2019). \textit{TinyML: Machine Learning with TensorFlow Lite on Arduino and Ultra-Low-Power Microcontrollers}. O'Reilly Media.
+
+\bibitem{goodfellow2016}
+Goodfellow, I., Bengio, Y., \& Courville, A. (2016). \textit{Deep Learning}. MIT Press.
+
+\bibitem{raschka2022}
+Raschka, S., \& Mirjalili, V. (2019). \textit{Python Machine Learning}. Packt Publishing.
+
+\end{thebibliography}
+
+\end{document}

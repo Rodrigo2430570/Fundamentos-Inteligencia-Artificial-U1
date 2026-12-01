@@ -1,0 +1,79 @@
+{
+  "archivos": [
+    {
+      "taller": "01_Vision_por_Computadora",
+      "archivo": "01_Vision_por_Computadora\\material_original\\Taller.mkv",
+      "bytes": 126922994,
+      "sha256": "45e959a4dd5c98cd68537bc7d0fbe077768b5e5939ebd80d9770d96b68c5451b"
+    },
+    {
+      "taller": "01_Vision_por_Computadora",
+      "archivo": "01_Vision_por_Computadora\\material_original\\Vision_por_Computadora_taller_explicado.pptx",
+      "bytes": 3498552,
+      "sha256": "eb1e4aa9c78b4802c6bd21c548ace7642c70c4243daa6fb9b498f27aab852181"
+    },
+    {
+      "taller": "02_Logica_Difusa",
+      "archivo": "02_Logica_Difusa\\material_original\\Fuzzy Logic.pdf",
+      "bytes": 1751902,
+      "sha256": "0810c5d4932d5abca182e11ec5344b2d575f14016210c0d911556c896ea177ea"
+    },
+    {
+      "taller": "02_Logica_Difusa",
+      "archivo": "02_Logica_Difusa\\material_original\\Fuzzy-Logic.mp4",
+      "bytes": 448649730,
+      "sha256": "47c0d21c01302b572c8bbf98625747f0e9f41503d441d17ab57376b34458c44d"
+    },
+    {
+      "taller": "02_Logica_Difusa",
+      "archivo": "02_Logica_Difusa\\material_original\\Taller-Difuso.md",
+      "bytes": 10529,
+      "sha256": "5b74ad414ca516196ee57ba922a6af2e71022bc02952fafda5b1e75731e9aab4"
+    },
+    {
+      "taller": "03_Algoritmos_Evolutivos",
+      "archivo": "03_Algoritmos_Evolutivos\\material_original\\Algoritmos Evolutivos - Reporte.pdf",
+      "bytes": 155941,
+      "sha256": "f99209a5545bb4486132d8aca9193e08813b7c461194b0c908172c8ffbcc8cf1"
+    },
+    {
+      "taller": "03_Algoritmos_Evolutivos",
+      "archivo": "03_Algoritmos_Evolutivos\\material_original\\taller_algoritmos_evolutivos_laberinto.ipynb",
+      "bytes": 108173,
+      "sha256": "3768a3291661fdb9179a7b1d994240b0c630fac4e364c8e4c5c6654b21b9955a"
+    },
+    {
+      "taller": "03_Algoritmos_Evolutivos",
+      "archivo": "03_Algoritmos_Evolutivos\\material_original\\Taller_practico.mp4",
+      "bytes": 125043183,
+      "sha256": "50a5156d4606b2262354b52eff965df4477a7b93375a1b886608d2474aa09155"
+    },
+    {
+      "taller": "04_Procesamiento_de_Lenguaje_Natural",
+      "archivo": "04_Procesamiento_de_Lenguaje_Natural\\material_original\\Presentacion.pdf",
+      "bytes": 358156,
+      "sha256": "04288f8d06b37e423f0e669ed259c3e1561e3d818d3c2bc8ae7c10cad6a5946b"
+    },
+    {
+      "taller": "04_Procesamiento_de_Lenguaje_Natural",
+      "archivo": "04_Procesamiento_de_Lenguaje_Natural\\material_original\\ProcesamientoLenguajeNatural.mp4",
+      "bytes": 63850926,
+      "sha256": "84affa98e45169a40009a166b71646c60e86f79398ad3e1fc62940aba9d76d22"
+    },
+    {
+      "taller": "05_Redes_Neuronales",
+      "archivo": "05_Redes_Neuronales\\material_original\\README.md",
+      "bytes": 4246,
+      "sha256": "dea8a7cb08538e6f734f62abea9ed79c110c977f69132ccc18b5f83aa8ffcf47"
+    },
+    {
+      "taller": "05_Redes_Neuronales",
+      "archivo": "05_Redes_Neuronales\\material_original\\Taller.md",
+      "bytes": 24847,
+      "sha256": "ba51d996d998ca1ebd5548e04abb79fcae7b8992d1722e5f3c90a6591b734b21"
+    }
+  ],
+  "repositorio_redes": "https://github.com/DiegoRIbarra/TallerSaid",
+  "commit": "221534001cd5fd6e6e6d2f9ff197db7479d27c0f",
+  "nota": "Las fuentes Drive se enlazan en los README de cada taller."
+}

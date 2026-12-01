@@ -1,0 +1,42 @@
+{
+  "operaciones": {
+    "OR": 0.8,
+    "AND": 0.4,
+    "NOT": 0.2
+  },
+  "caso_principal": 19.847607361963192,
+  "casos": [
+    {
+      "comida": 2,
+      "servicio": 3,
+      "propina": 10.838361,
+      "referencia": 10.84,
+      "con_regla_extra": 10.838361
+    },
+    {
+      "comida": 5,
+      "servicio": 5,
+      "propina": 12.666667,
+      "referencia": 12.67,
+      "con_regla_extra": 12.666667
+    },
+    {
+      "comida": 9,
+      "servicio": 9,
+      "propina": 16.806387,
+      "referencia": 16.81,
+      "con_regla_extra": 16.806387
+    },
+    {
+      "comida": 2,
+      "servicio": 9,
+      "propina": 13.056558,
+      "referencia": 13.06,
+      "con_regla_extra": 13.056558
+    }
+  ],
+  "rango_superficie": [
+    4.333333333333333,
+    21.0
+  ]
+}

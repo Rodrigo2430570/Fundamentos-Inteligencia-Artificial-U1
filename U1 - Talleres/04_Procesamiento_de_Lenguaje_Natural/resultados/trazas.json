@@ -1,0 +1,408 @@
+{
+  "Me encantó esta clase, fue muy divertida": {
+    "sentimiento": "POSITIVO",
+    "puntaje": 2,
+    "tokens": [
+      "me",
+      "encanto",
+      "esta",
+      "clase",
+      ",",
+      "fue",
+      "muy",
+      "divertida"
+    ],
+    "detalle": [
+      {
+        "token": "encanto",
+        "polaridad": 1,
+        "peso": 1,
+        "negado": false,
+        "aporte": 1
+      },
+      {
+        "token": "divertida",
+        "polaridad": 1,
+        "peso": 1,
+        "negado": false,
+        "aporte": 1
+      }
+    ]
+  },
+  "La clase estuvo aburrida y terrible": {
+    "sentimiento": "NEGATIVO",
+    "puntaje": -2,
+    "tokens": [
+      "la",
+      "clase",
+      "estuvo",
+      "aburrida",
+      "y",
+      "terrible"
+    ],
+    "detalle": [
+      {
+        "token": "aburrida",
+        "polaridad": -1,
+        "peso": 1,
+        "negado": false,
+        "aporte": -1
+      },
+      {
+        "token": "terrible",
+        "polaridad": -1,
+        "peso": 1,
+        "negado": false,
+        "aporte": -1
+      }
+    ]
+  },
+  "La clase estuvo divertida pero el contenido fue aburrido": {
+    "sentimiento": "NEGATIVO",
+    "puntaje": -1,
+    "tokens": [
+      "la",
+      "clase",
+      "estuvo",
+      "divertida",
+      "pero",
+      "el",
+      "contenido",
+      "fue",
+      "aburrido"
+    ],
+    "detalle": [
+      {
+        "token": "divertida",
+        "polaridad": 1,
+        "peso": 1,
+        "negado": false,
+        "aporte": 1
+      },
+      {
+        "token": "aburrido",
+        "polaridad": -1,
+        "peso": 2,
+        "negado": false,
+        "aporte": -2
+      }
+    ]
+  },
+  "La clase fue mala pero el profesor fue excelente": {
+    "sentimiento": "POSITIVO",
+    "puntaje": 1,
+    "tokens": [
+      "la",
+      "clase",
+      "fue",
+      "mala",
+      "pero",
+      "el",
+      "profesor",
+      "fue",
+      "excelente"
+    ],
+    "detalle": [
+      {
+        "token": "mala",
+        "polaridad": -1,
+        "peso": 1,
+        "negado": false,
+        "aporte": -1
+      },
+      {
+        "token": "excelente",
+        "polaridad": 1,
+        "peso": 2,
+        "negado": false,
+        "aporte": 2
+      }
+    ]
+  },
+  "La clase fue buena aunque el final fue horrible": {
+    "sentimiento": "NEGATIVO",
+    "puntaje": -1,
+    "tokens": [
+      "la",
+      "clase",
+      "fue",
+      "buena",
+      "aunque",
+      "el",
+      "final",
+      "fue",
+      "horrible"
+    ],
+    "detalle": [
+      {
+        "token": "buena",
+        "polaridad": 1,
+        "peso": 1,
+        "negado": false,
+        "aporte": 1
+      },
+      {
+        "token": "horrible",
+        "polaridad": -1,
+        "peso": 2,
+        "negado": false,
+        "aporte": -2
+      }
+    ]
+  },
+  "La sesión comienza a las ocho": {
+    "sentimiento": "NEUTRAL",
+    "puntaje": 0,
+    "tokens": [
+      "la",
+      "sesion",
+      "comienza",
+      "a",
+      "las",
+      "ocho"
+    ],
+    "detalle": []
+  },
+  "No fue buena": {
+    "sentimiento": "NEGATIVO",
+    "puntaje": -1,
+    "tokens": [
+      "no",
+      "fue",
+      "buena"
+    ],
+    "detalle": [
+      {
+        "token": "buena",
+        "polaridad": 1,
+        "peso": 1,
+        "negado": true,
+        "aporte": -1
+      }
+    ]
+  },
+  "No estuvo mal": {
+    "sentimiento": "POSITIVO",
+    "puntaje": 1,
+    "tokens": [
+      "no",
+      "estuvo",
+      "mal"
+    ],
+    "detalle": [
+      {
+        "token": "mal",
+        "polaridad": -1,
+        "peso": 1,
+        "negado": true,
+        "aporte": 1
+      }
+    ]
+  },
+  "La película fue buena sin embargo aburrida": {
+    "sentimiento": "NEGATIVO",
+    "puntaje": -1,
+    "tokens": [
+      "la",
+      "pelicula",
+      "fue",
+      "buena",
+      "sin embargo",
+      "aburrida"
+    ],
+    "detalle": [
+      {
+        "token": "buena",
+        "polaridad": 1,
+        "peso": 1,
+        "negado": false,
+        "aporte": 1
+      },
+      {
+        "token": "aburrida",
+        "polaridad": -1,
+        "peso": 2,
+        "negado": false,
+        "aporte": -2
+      }
+    ]
+  },
+  "INCREIBLE Y GENIAL": {
+    "sentimiento": "POSITIVO",
+    "puntaje": 2,
+    "tokens": [
+      "increible",
+      "y",
+      "genial"
+    ],
+    "detalle": [
+      {
+        "token": "increible",
+        "polaridad": 1,
+        "peso": 1,
+        "negado": false,
+        "aporte": 1
+      },
+      {
+        "token": "genial",
+        "polaridad": 1,
+        "peso": 1,
+        "negado": false,
+        "aporte": 1
+      }
+    ]
+  },
+  "No me gustó la película": {
+    "sentimiento": "NEGATIVO",
+    "puntaje": -1,
+    "tokens": [
+      "no",
+      "me",
+      "gusto",
+      "la",
+      "pelicula"
+    ],
+    "detalle": [
+      {
+        "token": "gusto",
+        "polaridad": 1,
+        "peso": 1,
+        "negado": true,
+        "aporte": -1
+      }
+    ]
+  },
+  "El servicio fue pesimo": {
+    "sentimiento": "NEGATIVO",
+    "puntaje": -1,
+    "tokens": [
+      "el",
+      "servicio",
+      "fue",
+      "pesimo"
+    ],
+    "detalle": [
+      {
+        "token": "pesimo",
+        "polaridad": -1,
+        "peso": 1,
+        "negado": false,
+        "aporte": -1
+      }
+    ]
+  },
+  "La película fue buena pero no fue divertida": {
+    "sentimiento": "NEGATIVO",
+    "puntaje": -1,
+    "tokens": [
+      "la",
+      "pelicula",
+      "fue",
+      "buena",
+      "pero",
+      "no",
+      "fue",
+      "divertida"
+    ],
+    "detalle": [
+      {
+        "token": "buena",
+        "polaridad": 1,
+        "peso": 1,
+        "negado": false,
+        "aporte": 1
+      },
+      {
+        "token": "divertida",
+        "polaridad": 1,
+        "peso": 2,
+        "negado": true,
+        "aporte": -2
+      }
+    ]
+  },
+  "No es mala, es excelente": {
+    "sentimiento": "POSITIVO",
+    "puntaje": 2,
+    "tokens": [
+      "no",
+      "es",
+      "mala",
+      ",",
+      "es",
+      "excelente"
+    ],
+    "detalle": [
+      {
+        "token": "mala",
+        "polaridad": -1,
+        "peso": 1,
+        "negado": true,
+        "aporte": 1
+      },
+      {
+        "token": "excelente",
+        "polaridad": 1,
+        "peso": 1,
+        "negado": false,
+        "aporte": 1
+      }
+    ]
+  },
+  "Ni buena ni mala": {
+    "sentimiento": "NEUTRAL",
+    "puntaje": 0,
+    "tokens": [
+      "ni",
+      "buena",
+      "ni",
+      "mala"
+    ],
+    "detalle": [
+      {
+        "token": "buena",
+        "polaridad": 1,
+        "peso": 1,
+        "negado": false,
+        "aporte": 1
+      },
+      {
+        "token": "mala",
+        "polaridad": -1,
+        "peso": 1,
+        "negado": false,
+        "aporte": -1
+      }
+    ]
+  },
+  "": {
+    "sentimiento": "NEUTRAL",
+    "puntaje": 0,
+    "tokens": [],
+    "detalle": []
+  },
+  "Qué bien, otra vez se cayó el sistema": {
+    "sentimiento": "POSITIVO",
+    "puntaje": 1,
+    "tokens": [
+      "que",
+      "bien",
+      ",",
+      "otra",
+      "vez",
+      "se",
+      "cayo",
+      "el",
+      "sistema"
+    ],
+    "detalle": [
+      {
+        "token": "bien",
+        "polaridad": 1,
+        "peso": 1,
+        "negado": false,
+        "aporte": 1
+      }
+    ]
+  }
+}

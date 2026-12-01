@@ -1,0 +1,52 @@
+{
+  "estado": "correcto",
+  "talleres": [
+    {
+      "taller": "01_Vision_por_Computadora",
+      "celdas_ejecutadas": 7,
+      "errores": 0,
+      "figuras_en_cuaderno": 1,
+      "html_bytes": 2072692
+    },
+    {
+      "taller": "02_Logica_Difusa",
+      "celdas_ejecutadas": 9,
+      "errores": 0,
+      "figuras_en_cuaderno": 2,
+      "html_bytes": 407876
+    },
+    {
+      "taller": "03_Algoritmos_Evolutivos",
+      "celdas_ejecutadas": 17,
+      "errores": 0,
+      "figuras_en_cuaderno": 4,
+      "html_bytes": 548774
+    },
+    {
+      "taller": "04_Procesamiento_de_Lenguaje_Natural",
+      "celdas_ejecutadas": 6,
+      "errores": 0,
+      "figuras_en_cuaderno": 0,
+      "html_bytes": 302008
+    },
+    {
+      "taller": "05_Redes_Neuronales",
+      "celdas_ejecutadas": 25,
+      "errores": 0,
+      "figuras_en_cuaderno": 4,
+      "html_bytes": 537484
+    }
+  ],
+  "comprobaciones": [
+    "5 notebooks con todas las celdas ejecutadas y cero errores",
+    "Modelos guardados legibles y coherentes con sus métricas",
+    "Sin copias exactas de prueba en entrenamiento de visión",
+    "5 referencias numéricas de lógica difusa reproducidas",
+    "Laberinto reproducido y 50 experimentos guardados",
+    "17 frases de práctica de PLN",
+    "MNIST: pesos finitos y matriz de 10 000 pruebas con 7 954 aciertos",
+    "Enlaces locales del índice existentes",
+    "Sin manifiestos de descarga autenticada temporales",
+    "Único archivo suelto en la raíz: README.md"
+  ]
+}

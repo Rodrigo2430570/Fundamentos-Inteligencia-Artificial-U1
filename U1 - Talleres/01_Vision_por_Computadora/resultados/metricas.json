@@ -1,0 +1,198 @@
+{
+  "metodo": "MLP local 464 -> 64 ReLU -> 3 softmax; características RGB y HSV; no equivale al modelo MobileNet de Teachable Machine",
+  "semilla": 42,
+  "imagenes_iniciales": 60,
+  "imagenes_mejoradas": 360,
+  "capturas_independientes_entrenamiento": 39,
+  "imagenes_reservadas": 6,
+  "inicial": [
+    {
+      "archivo": "Prueba_Limon_Fondo_Diferente.jpeg",
+      "real": "limon",
+      "prediccion": "limon",
+      "porcentaje": 100.0,
+      "acierto": true,
+      "p_fondo": 0.0,
+      "p_limon": 1.0,
+      "p_naranja": 0.0
+    },
+    {
+      "archivo": "Prueba_Limon_No_Luz.jpeg",
+      "real": "limon",
+      "prediccion": "limon",
+      "porcentaje": 98.6076,
+      "acierto": true,
+      "p_fondo": 0.01373003,
+      "p_limon": 0.98607617,
+      "p_naranja": 0.0001938
+    },
+    {
+      "archivo": "Prueba_Limon_Original.jpeg",
+      "real": "limon",
+      "prediccion": "fondo",
+      "porcentaje": 69.5587,
+      "acierto": false,
+      "p_fondo": 0.69558658,
+      "p_limon": 0.28196723,
+      "p_naranja": 0.02244619
+    },
+    {
+      "archivo": "Prueba_Naranja_Fondo_Diferente.jpeg",
+      "real": "naranja",
+      "prediccion": "limon",
+      "porcentaje": 99.9997,
+      "acierto": false,
+      "p_fondo": 9.2e-07,
+      "p_limon": 0.99999705,
+      "p_naranja": 2.03e-06
+    },
+    {
+      "archivo": "Prueba_Naranja_No_Luz.jpeg",
+      "real": "naranja",
+      "prediccion": "naranja",
+      "porcentaje": 99.9958,
+      "acierto": true,
+      "p_fondo": 4.152e-05,
+      "p_limon": 8.6e-07,
+      "p_naranja": 0.99995762
+    },
+    {
+      "archivo": "Prueba_Naranja_Original.jpeg",
+      "real": "naranja",
+      "prediccion": "naranja",
+      "porcentaje": 99.9957,
+      "acierto": true,
+      "p_fondo": 6.5e-07,
+      "p_limon": 4.259e-05,
+      "p_naranja": 0.99995676
+    }
+  ],
+  "mejorado": [
+    {
+      "archivo": "Prueba_Limon_Fondo_Diferente.jpeg",
+      "real": "limon",
+      "prediccion": "limon",
+      "porcentaje": 99.553,
+      "acierto": true,
+      "p_fondo": 0.0019201,
+      "p_limon": 0.99552994,
+      "p_naranja": 0.00254995
+    },
+    {
+      "archivo": "Prueba_Limon_No_Luz.jpeg",
+      "real": "limon",
+      "prediccion": "limon",
+      "porcentaje": 99.9857,
+      "acierto": true,
+      "p_fondo": 0.00014029,
+      "p_limon": 0.99985655,
+      "p_naranja": 3.16e-06
+    },
+    {
+      "archivo": "Prueba_Limon_Original.jpeg",
+      "real": "limon",
+      "prediccion": "limon",
+      "porcentaje": 55.5867,
+      "acierto": true,
+      "p_fondo": 0.43619858,
+      "p_limon": 0.55586677,
+      "p_naranja": 0.00793466
+    },
+    {
+      "archivo": "Prueba_Naranja_Fondo_Diferente.jpeg",
+      "real": "naranja",
+      "prediccion": "naranja",
+      "porcentaje": 99.9382,
+      "acierto": true,
+      "p_fondo": 0.00010027,
+      "p_limon": 0.00051808,
+      "p_naranja": 0.99938165
+    },
+    {
+      "archivo": "Prueba_Naranja_No_Luz.jpeg",
+      "real": "naranja",
+      "prediccion": "naranja",
+      "porcentaje": 60.1246,
+      "acierto": true,
+      "p_fondo": 0.39825613,
+      "p_limon": 0.000498,
+      "p_naranja": 0.60124587
+    },
+    {
+      "archivo": "Prueba_Naranja_Original.jpeg",
+      "real": "naranja",
+      "prediccion": "naranja",
+      "porcentaje": 100.0,
+      "acierto": true,
+      "p_fondo": 0.0,
+      "p_limon": 0.0,
+      "p_naranja": 1.0
+    }
+  ],
+  "reserva_final": [
+    {
+      "archivo": "Fondo8.jpg",
+      "real": "fondo",
+      "prediccion": "fondo",
+      "porcentaje": 99.9998,
+      "acierto": true,
+      "p_fondo": 0.99999786,
+      "p_limon": 2.11e-06,
+      "p_naranja": 3e-08
+    },
+    {
+      "archivo": "Fondo9.jpg",
+      "real": "fondo",
+      "prediccion": "fondo",
+      "porcentaje": 99.926,
+      "acierto": true,
+      "p_fondo": 0.99926036,
+      "p_limon": 0.00073941,
+      "p_naranja": 2.4e-07
+    },
+    {
+      "archivo": "Limon7.jpg",
+      "real": "limon",
+      "prediccion": "limon",
+      "porcentaje": 99.1636,
+      "acierto": true,
+      "p_fondo": 0.00801416,
+      "p_limon": 0.99163641,
+      "p_naranja": 0.00034943
+    },
+    {
+      "archivo": "Limon9.jpg",
+      "real": "limon",
+      "prediccion": "limon",
+      "porcentaje": 99.9636,
+      "acierto": true,
+      "p_fondo": 3.408e-05,
+      "p_limon": 0.99963565,
+      "p_naranja": 0.00033027
+    },
+    {
+      "archivo": "Naranja7.jpg",
+      "real": "naranja",
+      "prediccion": "naranja",
+      "porcentaje": 100.0,
+      "acierto": true,
+      "p_fondo": 0.0,
+      "p_limon": 0.0,
+      "p_naranja": 1.0
+    },
+    {
+      "archivo": "Naranja8.jpg",
+      "real": "naranja",
+      "prediccion": "naranja",
+      "porcentaje": 100.0,
+      "acierto": true,
+      "p_fondo": 0.0,
+      "p_limon": 7e-08,
+      "p_naranja": 0.99999993
+    }
+  ],
+  "exactitud_inicial": 0.6666666666666666,
+  "exactitud_mejorada": 1.0,
+  "exactitud_reserva": 1.0,
+  "advertencia": "Los porcentajes son salidas softmax del clasificador, no probabilidades calibradas de acierto. El conjunto es pequeño y solo contiene dos frutas físicas."
+}

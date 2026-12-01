@@ -1,0 +1,45 @@
+# Entornos de Python, cachés y archivos locales
+.venv/
+venv/
+env/
+__pycache__/
+*.py[co]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+!.env.template
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+
+# Archivos que genera la compilación del reporte en LaTeX
+/U1 - Lectura analítica - Historia de la IA/*.aux
+/U1 - Lectura analítica - Historia de la IA/*.fdb_latexmk
+/U1 - Lectura analítica - Historia de la IA/*.fls
+/U1 - Lectura analítica - Historia de la IA/*.log
+/U1 - Lectura analítica - Historia de la IA/*.out
+/U1 - Lectura analítica - Historia de la IA/*.synctex.gz
+/U1 - Lectura analítica - Historia de la IA/*.toc
+
+# Tablas intermedias del script de Bash
+/U1 - Programacion bash/oecd_bli_2015_filtrado.csv
+/U1 - Programacion bash/oecd_bli_2015_filtrado_ordenado.csv
+/U1 - Programacion bash/gdp_per_capita_filtrado.csv
+/U1 - Programacion bash/gdp_per_capita_filtrado_ordenado.csv
+
+# Datos regenerados por el taller de visión y cachés de las herramientas
+/U1 - Talleres/01_Vision_por_Computadora/datos/preparado_inicial/
+/U1 - Talleres/01_Vision_por_Computadora/datos/preparado_mejorado/
+/U1 - Talleres/herramientas/cache_modelos/
+/U1 - Talleres/herramientas/kernel_local/
+/U1 - Talleres/herramientas/revision_visual/
+/U1 - Talleres/herramientas/descarga*.json
+
+# Videos de clase de gran tamaño que se conservan localmente
+/U1 - Talleres/01_Vision_por_Computadora/material_original/Taller.mkv
+/U1 - Talleres/02_Logica_Difusa/material_original/Fuzzy-Logic.mp4
+/U1 - Talleres/03_Algoritmos_Evolutivos/material_original/Taller_practico.mp4
+/U1 - Talleres/04_Procesamiento_de_Lenguaje_Natural/material_original/ProcesamientoLenguajeNatural.mp4

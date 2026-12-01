@@ -1,0 +1,7 @@
+{
+  "casos": 17,
+  "aciertos_original": 9,
+  "aciertos_mejorado": 16,
+  "casos_demostracion": 3,
+  "advertencia": "Casos didácticos con etiquetas manuales; no constituyen una evaluación representativa de lenguaje natural. El sarcasmo sigue fallando. Los puntajes no son porcentajes de confianza."
+}
