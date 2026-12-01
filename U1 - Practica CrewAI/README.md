@@ -21,7 +21,7 @@ python main.py
 
 ## Demostración con CrewAI
 
-Este modo ejecuta los dos agentes en CrewAI con un adaptador determinista. El adaptador comprueba que el analista recibió los fragmentos y que el redactor recibió las fichas de la primera tarea. No requiere Ollama, una clave ni un modelo descargado.
+Este modo ejecuta los dos agentes en CrewAI con un adaptador determinista. El adaptador comprueba que el analista recibió los fragmentos y que el redactor recibió las fichas de la primera tarea.
 
 En Windows, crea el entorno con Python 3.12 desde PowerShell.
 
